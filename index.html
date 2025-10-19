@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Card</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <article data-testid="test-profile-card">
+    <section class="card" role="region" aria-labelledby="profile-name">
+      <figure>
+        <img src="./images/profile picture.jpg" alt="avatar of Lanre" data-testid="test-user-avatar"
+          class="natural-dimension" />
+      </figure>
+      <header>
+        <h2 id="profile-name" data-testid="test-user-name">
+          Salaudeen Olanrewaju
+        </h2>
+        <h4 data-testid="test-user-jobtitle">Front-End Engineer</h4>
+      </header>
+      <section>
+        <p data-testid="test-user-bio">
+          Olanrewaju is a Frontend Engineer skilled in HTML, CSS, JavaScript,
+          React, and TypeScript. He builds accessible, efficient web
+          applications with experience.
+        </p>
+      </section>
+      <footer>
+        <p data-testid="test-user-location">Ibadan Oyo state</p>
+        <p data-testid="test-user-emailaddress">
+          <a href="mailto:salaudeenwarees9@gmail.com">salaudeenwarees9@gmail.com</a>
+        </p>
+        <nav class="social-links" data-testid="test-user-social-links">
+          <a href="https://www.linkedin.com/in/salaudeen-olanrewaju-w/" target="_blank" aria-label="LinkedIn profile"
+            data-testid="test-user-social-linkedin" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/Wsalaudeen" target="_blank" aria-label="GitHub profile"
+            data-testid="test-user-social-github" rel="noopener noreferrer">GitHub</a>
+          <a href="https://x.com/w_salaudeen" target="_blank" aria-label="Twitter profile"
+            data-testid="test-user-social-twitter" rel="noopener noreferrer">Twitter</a>
+        </nav>
+        <section class="interests" aria-labelledby="interests-heading">
+          <h3>Hobbies &amp; Dislikes</h3>
+          <section data-testid="test-user-hobbies">
+            <h4>Hobbies</h4>
+            <ul>
+              <li>Coding</li>
+              <li>Reading</li>
+            </ul>
+          </section>
+          <section data-testid="test-user-dislikes">
+            <h4>Dislikes</h4>
+            <ul>
+              <li>Spicy Food</li>
+              <li>Traffic Jams</li>
+            </ul>
+          </section>
+
+          <p id="utc-time" data-testid="test-user-time" aria-live="polite"></p>
+      </footer>
+    </section>
+  </article>
+  <script src="./index.js"></script>
+</body>
+</html>
